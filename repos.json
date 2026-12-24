@@ -14,6 +14,7 @@
     "withersky/thinkpad-t480-efi-sonoma",
     "withersky/tftpd-manager",
     "withersky/Withersky-Tech-Fetch",
-    "withersky/openwrt-wr841n-v13"
+    "withersky/openwrt-wr841n-v13",
+    "withersky/openwrt-dir300b5"
   ]
 }
